@@ -1,0 +1,54 @@
+# Features
+
+- [x] Shared navigation links three pages and jumps directly to merch.
+- [x] Artist profile introduces dekayz*, the MC MARBEE alias and all seven label members.
+- [x] Artwork grid opens a dialog with previous, next, close and Escape controls.
+- [x] Merch displays a coming-soon message without checkout.
+- [x] Blue header includes a right-aligned transparent signature linking home.
+- [x] F1LL MY R00M Remix links to YouTube on two pages.
+- [x] The revised Digipak opens at full resolution from the Artwork page.
+- [x] The homepage roster uses the original dark-backed logo. The transparent smiley remains the site icon.
+- [x] Singles lists seven standalone SoundCloud tracks, each with its own image, credits, posting date and link.
+- [x] Music includes seven releases and seven standalone uploads. Smaller covers adapt to viewport height and phone width.
+- [x] 后摩登 includes the original cover, release date and track-by-track credits.
+- [x] 17 gallery thumbnails include the Jonas YouTube link and an expandable Digipak.
+- [x] Home introduces the label, music, photography, film and design alongside F1LL MY R00M Remix. The caption includes a direct YouTube link.
+- [x] Both diaoS CLub headings open the SoundCloud profile.
+- [x] Square thumbnails preserve image proportions with centered cropping.
+- [x] Music credits dekayz* for all covers except one eighty one. Artwork shows 12 distinct cover designs.
+- [x] Home lists dekayz* (MC MARBEE) in the roster and mentions beat production.
+- [x] Music uses larger responsive type and right-aligned covers for albums and singles.
+- [x] Music shows separate production credits on 31 entries, including all of 后摩登 and all seven SoundCloud singles.
+- [x] Singles display smaller production credits beneath the artist names.
+- [x] Track listings identify featured artists and match the homepage remix credit.
+- [x] The jack ma single lists all three collaborators separately from the producer credit.
+- [x] Only the outgoing arrow gets double-size text. Single producer credits use 11–12px regular type.
+- [x] Both diaoS CLub projects show their full release dates and runtimes.
+- [x] 空悲切 links directly to the song on NetEase.
+- [x] 疼痛冬天 links directly to both NetEase and SoundCloud.
+- [x] 天使与天使 links directly to its NetEase album.
+- [x] one eighty one links directly to its NetEase album.
+- [x] 后摩登 links directly to its NetEase album.
+- [x] Streaming rows use smaller uppercase platform links with hover and keyboard focus underlines.
+- [x] The shared header displays three aliases in a muted blue column that becomes a single row at 850px and below.
+- [x] The dekayz* roster link opens the artist’s NetEase profile.
+- [x] The homepage roster uses responsive vertical padding and a single divider before Merch.
+- [x] All 51 tracks show durations, including 老外你好 and the 30 SoundCloud entries.
+- [x] Seven label singles follow the mixtapes in the same layout as 空悲切 with compact production credits.
+- [x] The home roster groups MC ENGINE with NUMB under one artist profile.
+- [x] Both linked roster names use the same format with their aliases in parentheses.
+- [x] Both label mixtapes show collaborators separated by × below the title.
+
+- [x] Home embeds a responsive YouTube player with inline controls and fullscreen directly in HTML.
+- [x] The centered roster logo scales up to 210px within its column.
+
+- [x] Preview.command serves the portfolio on localhost. The homepage contains the YouTube iframe directly in HTML.
+- [x] The homepage uses the supplied YouTube embed URL and permissions with responsive 16:9 sizing.
+
+- [x] Click a multi-track title to slide its tracklist open or closed. One-track releases stay visible.
+- [x] Produced by me opens the lists and highlights 31 production credits. Turning it off restores the previous layout.
+- [x] Filter artwork by Covers, Digital art, Photography, Packaging or Film. The viewer cycles through the selected images.
+- [x] Click the home roster logo to jump to one of two diaoS CLub projects or seven label singles at random.
+- [x] Header names scramble in sequence automatically unless reduced motion is enabled.
+- [x] The graffiti tag tilts on hover or keyboard focus.
+- [x] Uppercase artwork filters use equal spacing and wrap on narrow screens.

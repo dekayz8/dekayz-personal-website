@@ -1,0 +1,179 @@
+:root {
+  --ink:#092fbc;
+  --light:#e5efff;
+  --second:#405db1;
+  --gap:clamp(22px,2.6vw,48px);
+  --display:clamp(28px,3.42vw,68px);
+}
+* { box-sizing:border-box }
+body {
+  margin:0 auto;
+  padding:var(--gap);
+  max-width:2000px;
+  background:var(--light);
+  color:var(--ink);
+  font:700 clamp(15px,1.12vw,21px)/1.22 "Helvetica Neue",Arial,sans-serif;
+  letter-spacing:-.025em;
+}
+::selection { background:var(--ink); color:white }
+a,button { color:inherit; text-underline-offset:.1em }
+a:hover,button:hover { color:#5573ee }
+:focus-visible { outline:3px solid currentColor; outline-offset:3px }
+img { display:block; width:100% }
+h1,h2,h3,p,ol { margin:0 }
+header,.hero,article,.row {
+  display:grid;
+  grid-template-columns:31% minmax(0,1fr);
+  gap:var(--gap);
+  align-items:start;
+}
+header,.row h2,#club {
+  font-size:var(--display);
+  line-height:.96;
+  letter-spacing:-.055em;
+}
+header {
+  margin-bottom:var(--gap);
+  grid-template-columns:31% minmax(0,1fr) 34.5%;
+}
+.aliases { color:#7085b6 }
+.aliases span { display:block; white-space:nowrap }
+header a { text-decoration:none }
+header a[aria-current],nav a:hover { text-decoration:underline; text-decoration-thickness:.075em }
+.tag { width:100%; align-self:center; justify-self:end }
+h1,h2,h3,small,.caption,footer,.video { font-size:inherit; text-transform:uppercase }
+small,time,.caption,footer { color:var(--second) }
+.bio { max-width:34ch }
+.bio p { margin:.4em 0 1em; font-size:1.18em; line-height:1.17 }
+.stream {
+  color:#101b3c;
+  font-size:max(13px,.82em);
+  line-height:1.4;
+  text-transform:uppercase;
+  font-weight:700;
+}
+.stream a { color:var(--ink); text-decoration:none; white-space:nowrap }
+.stream a:hover,.stream a:focus-visible { text-decoration:underline }
+ol { list-style:decimal-leading-zero inside; padding:0 }
+li { padding:.09em 0 }
+li::marker { color:var(--second); font-variant-numeric:tabular-nums }
+.caption,footer { display:flex; align-items:center; justify-content:space-between }
+button { border:0; background:none; min-width:42px; min-height:44px; font:bold 26px Arial; cursor:pointer }
+.row,footer { margin-top:var(--gap); border-top:2px solid; padding-top:1em }
+.row h2,#club { text-transform:none }
+.roster { align-items:center; border-top:0; padding-block:clamp(32px, 3.5vw, 64px) }
+.logo { width:clamp(82px,12vw,210px); max-width:100%; justify-self:center }
+.row p { margin-top:.7em }
+.names { font-size:1.45em }
+#merch { margin-top:0; align-items:baseline }
+#merch:target { background:var(--ink); color:white; padding:var(--gap) }
+#merch:target small { color:inherit }
+article,#club { margin-top:var(--gap); scroll-margin:1rem }
+article>img { grid-area:1/2 }
+article>div { grid-area:1/1; max-width:36em }
+article:target h3 { text-decoration:underline }
+article h3 { font-size:1.85em; margin:.18em 0 }
+article ol { margin:1em 0; line-height:1.35 }
+time { float:right; font-variant-numeric:tabular-nums }
+.gallery a:hover span { text-decoration:underline }
+dialog { border:0; color:var(--ink); background:var(--light); padding:12px }
+dialog::backdrop { background:#00164be8 }
+@media (max-width:850px) {
+  header { grid-template-columns:1fr 37%; font-size:5.8vw; gap:8px }
+  .tag { grid-area:1/2 }
+  .aliases { grid-area:2/1/3/-1; font-size:.78em; line-height:1.15; color:#536ca2 }
+  .aliases span { display:inline }
+  .hero { grid-template-columns:100%; gap:14px }
+  .row { grid-template-columns:24% 1fr }
+  .caption,footer { font-size:12px }
+  button { min-width:34px }
+}
+
+.feature { min-width:0 }
+.feature iframe {
+  display:block; width:100%; height:auto; aspect-ratio:16/9; border:0;
+  background:var(--ink);
+}
+.feature .caption { margin-top:.65em; gap:10px }
+.gallery {
+  display:grid; grid-template-columns:repeat(4,minmax(0,1fr));
+  gap:16px; margin-top:1em;
+}
+.gallery a { text-decoration:none; font-size:clamp(12px,1.05vw,18px) }
+.gallery img {
+  width:100%; height:auto; aspect-ratio:1 / 1;
+  object-fit:cover; margin-bottom:6px; background:#cadbff;
+}
+.gallery a:hover img { outline:3px solid var(--ink) }
+dialog img { width:auto; max-width:86vw; max-height:75svh; margin:auto; cursor:zoom-in }
+dialog .caption { flex-wrap:wrap }
+@media(max-width:850px) {
+  .bio { max-width:none }
+  .feature { grid-row:1 }
+  .gallery { grid-template-columns:repeat(2,minmax(0,1fr)); gap:14px 10px }
+}
+
+/* Keep release credits and artwork together at shorter viewport heights. */
+article {
+  grid-template-columns:minmax(0,1fr) min(47%,56vh,555px);
+  font-size:clamp(17px,1.55vw,28px);
+  margin-top:clamp(22px,2.6vw,38px);
+}
+article>img { justify-self:end; max-width:100%; height:auto }
+@media(max-width:850px) {
+  article { grid-template-columns:minmax(0,1fr) 40%; gap:14px }
+}
+@media(max-width:560px) {
+  article { grid-template-columns:1fr }
+  article>img { grid-area:1/1; width:min(62vw,260px) }
+  article>div { grid-area:2/1 }
+}
+
+.producer { color:var(--second); font-size:.82em; white-space:nowrap; letter-spacing:normal }
+.single .producer { display:block; margin-top:.2em; font-size:clamp(11px,.8vw,12px); font-weight:400; line-height:1.3 }
+.timed li { display:list-item; position:relative; padding-right:3.4em }
+.timed li time { position:absolute; top:.09em; right:0 }
+
+.video-link {
+  display:grid; place-items:center; aspect-ratio:16/9;
+  color:white; font-size:3rem; text-decoration:none;
+  background:linear-gradient(#0004,#0004),url("https://i.ytimg.com/vi/6cSjsV2rKuM/hqdefault.jpg") center/cover,var(--ink);
+}
+
+/* Interactive header */
+.aliases { position:relative }
+.aliases span { position:relative }
+.aliases span[data-scramble] { color:transparent }
+.aliases span[data-scramble]::before {
+  content:attr(data-scramble); position:absolute; inset:0;
+  color:var(--second); overflow:hidden; white-space:nowrap;
+}
+@media (prefers-reduced-motion:no-preference) {
+  .tag img,.logo img { transition:transform .22s ease-out }
+  .tag:is(:hover,:focus-visible) img { transform:rotate(-4deg) }
+  .logo:is(:hover,:focus-visible) img { transform:rotate(8deg) scale(1.04) }
+}
+
+/* Release and gallery controls */
+.tools:not([hidden]) {
+  display:flex; flex-wrap:wrap; align-items:center;
+  gap:0 1em; margin-top:.5em;
+}
+.tools button,.track-toggle {
+  font:inherit; letter-spacing:inherit; text-transform:inherit;
+  text-align:left; padding:0;
+}
+.tools button { color:var(--second) }
+#filters button { min-width:0; text-transform:uppercase }
+.tools button:hover,.tools button[aria-pressed=true] {
+  color:var(--ink); text-decoration:underline; text-decoration-thickness:.13em;
+}
+#production::before { content:'[ + ] '; font-size:.86em }
+#production[aria-pressed=true]::before { content:'[ ✓ ] ' }
+.track-toggle::after {
+  content:' +'; font-size:.72em; vertical-align:middle; color:var(--second);
+}
+.track-toggle[aria-expanded=true]::after { content:' −' }
+.highlight .timed li:not(.mine) { color:#586b95; font-weight:400 }
+.highlight .mine { background:#c6dafe }
+.highlight .mine .producer { color:var(--ink) }

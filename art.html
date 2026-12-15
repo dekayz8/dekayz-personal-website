@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Artwork — dekayz* / diaoS CLub</title>
+  <link rel="icon" href="assets/logo.png">
+  <link rel="stylesheet" href="style.css?v=77">
+  <script async src="https://code.jquery.com/jquery-3.7.1.min.js"
+    integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+  <script defer src="site.js?v=79"></script>
+</head>
+<body>
+  <header>
+    <div>
+      <a class="brand" href="index.html">dekayz*</a>
+      <nav><a href="index.html">Home</a>, <a href="music.html">Music</a>,<br><a href="art.html" aria-current="page">Artwork</a>, <a href="index.html#merch">Merch</a>.</nav>
+    </div>
+    <p class="aliases"><span>dekayz*,</span> <span>MC MARBEE,</span> <span>daiz,</span></p>
+    <a class="tag" href="index.html" aria-label="dekayz* home"><img src="assets/tag.png" alt="dekayz* graffiti signature"></a>
+  </header>
+  <main>
+    <h1>Artwork</h1><small>Film, packaging, covers &amp; digital art by dekayz*</small>
+    <div hidden role="group" aria-label="Filter artwork" class="tools" id="filters">
+      <button data-filter="all" aria-pressed="true">All</button>
+      <button data-filter="covers">Covers</button>
+      <button data-filter="digital">Digital art</button>
+      <button data-filter="photography">Photography</button>
+      <button data-filter="packaging">Packaging</button>
+      <button data-filter="film">Film</button>
+    </div>
+    <div class="gallery" id="covers">
+      <a id="blue" data-category="covers" href="assets/blue.jpg"><img src="assets/blue.jpg" alt="Blue portrait with rippling lines and vertical lettering"><span>01　空悲切 ↗</span></a>
+      <a id="angel" data-category="covers" href="assets/angel.jpg"><img src="assets/angel.jpg" alt="White winged figure formed from faint lettering"><span>02　天使与天使 / LONES ↗</span></a>
+      <a id="mc" data-category="covers" href="assets/mc.jpg"><img src="assets/mc.jpg" alt="Distorted portrait with pink hair and round glasses"><span>03　我爱MC赵小六 ↗</span></a>
+      <a id="winter" data-category="covers" href="assets/winter.jpg"><img loading="lazy" src="assets/winter.jpg" alt="Overlapping search windows on a dark desktop"><span>04　疼痛冬天 ↗</span></a>
+      <a id="houmodeng" data-category="covers photography" href="assets/houmodeng.jpg"><img loading="lazy" src="assets/houmodeng.jpg" alt="A figure on a tree-lined street at dusk"><span>05　后摩登 ↗</span></a>
+      <a id="tape" data-category="covers photography" href="assets/tape.jpg"><img loading="lazy" src="assets/tape.jpg" alt="Black sock in the foreground with a cat behind it"><span>06　只穿黑袜tape ↗</span></a>
+      <a id="mixtape" data-category="covers photography" href="assets/mixtape.jpg"><img loading="lazy" src="assets/mixtape.jpg" alt="Silhouette against a window with white lettering"><span>07　小悲咒 Mixtape ↗</span></a>
+      <a id="single-2" data-category="covers" href="assets/single-2.jpg"><img loading="lazy" src="assets/single-2.jpg" alt="Upload dialog with a red file size warning"><span>08　Sheme Wanyier ↗</span></a>
+      <a id="single-3" data-category="covers" href="assets/single-3.jpg"><img loading="lazy" src="assets/single-3.jpg" alt="Side profile with oversized sunglasses and orange lettering"><span>09　低调 ↗</span></a>
+      <a id="single-5" data-category="covers" href="assets/single-5.jpg"><img loading="lazy" src="assets/single-5.jpg" alt="A steep line on a printed graph"><span>10　underground??? ↗</span></a>
+      <a id="single-6" data-category="covers photography" href="assets/single-6.jpg"><img loading="lazy" src="assets/single-6.jpg" alt="Close-up of a Hotel Madrid card"><span>11　jack ma ↗</span></a>
+      <a id="single-7" data-category="covers photography" href="assets/single-7.jpg"><img loading="lazy" src="assets/single-7.jpg" alt="Dark grainy street scene"><span>12　天塌下来我当被子盖 ↗</span></a>
+      <a id="lines" data-category="digital" href="assets/lines.png"><img loading="lazy" src="assets/lines.png" alt="Cyan loops and magenta lines layered over cobalt blue"><span>13　Digital art 01 ↗</span></a>
+      <a id="pink" data-category="digital" href="assets/pink.jpg"><img loading="lazy" src="assets/pink.jpg" alt="Curved lettering and a black diagonal across a hot pink collage"><span>14　Digital art 02 ↗</span></a>
+      <a id="wave" data-category="digital" href="assets/wave.jpg"><img loading="lazy" src="assets/wave.jpg" alt="A blue rectangle over a sweeping cyan and white distortion"><span>15　Digital art 03 ↗</span></a>
+      <a id="digipak" data-category="packaging" href="assets/DIGIPAK.png"><img src="assets/DIGIPAK.png" alt="NUMB’s LUV GAME W/O LUV disc, packaging and lyric booklet"><span>16　Digipak ↗</span></a>
+      <a id="jonas" data-category="film" href="https://youtu.be/YqFrkjyEVIE"><img src="https://i.ytimg.com/vi/YqFrkjyEVIE/hqdefault.jpg" alt="Jonas movie intro"><span>17　▶ Jonas · 2:09 ↗</span></a>
+    </div>
+    <dialog aria-label="Artwork viewer">
+      <a class="original" aria-label="Open full-resolution image"><img alt=""></a>
+      <div class="caption"><span aria-live="polite"></span><div>
+        <button aria-label="Previous artwork">←</button><button aria-label="Next artwork">→</button>
+        <button aria-label="Close">×</button>
+      </div></div>
+    </dialog>
+  </main>
+  <footer><span>© 2026 dekayz* / diaoS CLub</span><a href="#top">Back to top ↑</a></footer>
+</body>
+</html>
